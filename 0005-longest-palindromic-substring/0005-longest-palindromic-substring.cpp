@@ -1,30 +1,34 @@
 class Solution {
 public:
-    int palindrome(string &s,int left,int right,int n)
+    pair<int,int> manacher(int idx1, int idx2, int n, string&s)
     {
-        while(left>=0 && right<n && s[left]==s[right])
+        while(idx1 >=0 && idx2 < n && s[idx1] == s[idx2])
         {
-            left--;
-            right++;
+            idx1--;
+            idx2++;
         }
-        return right-left-1;
-    }
-    string longestPalindrome(string s) {
-        int n=s.size();
-        int start=0;
-        int max_length=0;
-        for(int i=0;i<n;i++)
-        {
-            int odd=palindrome(s,i,i,n);//for "abcba"
-            int even=palindrome(s,i,i+1,n);// for "abba"
 
-            int length=max(odd,even);
-            if(max_length<length)
+        return {idx1+1 , idx2 - idx1 -1};
+    }
+    string longestPalindrome(string s) 
+    {
+        int n = s.size();
+        pair<int,int>ans = {0,1};
+        for(int i=0 ; i<n ; i++)
+        {
+            pair<int,int>ans1 = manacher(i,i+1,n,s);
+            pair<int,int>ans2 = manacher(i,i,n,s);
+
+            if(ans1.second > ans2.second)
             {
-                max_length=length;
-                start=i-(max_length-1)/2;
+                ans = ans.second > ans1.second ? ans:ans1;
             }
-        }
-        return s.substr(start,max_length);
+            else
+            {
+                ans = ans.second > ans2.second ?ans:ans2;               
+            }
+        } 
+
+        return s.substr(ans.first,ans.second);   
     }
 };
