@@ -111,6 +111,7 @@ Welcome to my repository where I’ve organized 400+ LeetCode solutions, written
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kvarun0627/Leetcode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0813-largest-sum-of-averages](https://github.com/kvarun0627/Leetcode-Problems/tree/main/0813-largest-sum-of-averages/) | Medium |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/kvarun0627/Leetcode-Problems/tree/main/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/kvarun0627/Leetcode-Problems/tree/main/3850-count-sequences-to-k/) | Hard |
@@ -151,6 +152,7 @@ Welcome to my repository where I’ve organized 400+ LeetCode solutions, written
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kvarun0627/Leetcode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/kvarun0627/Leetcode-Problems/tree/main/1793-maximum-score-of-a-good-subarray/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -198,6 +200,7 @@ Welcome to my repository where I’ve organized 400+ LeetCode solutions, written
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kvarun0627/Leetcode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/kvarun0627/Leetcode-Problems/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/kvarun0627/Leetcode-Problems/tree/main/3864-minimum-cost-to-partition-a-binary-string/) | Hard |
 ## Divide and Conquer
@@ -216,4 +219,8 @@ Welcome to my repository where I’ve organized 400+ LeetCode solutions, written
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/kvarun0627/Leetcode-Problems/tree/main/3956-maximum-sum-of-m-non-overlapping-subarrays-i/) | Hard |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kvarun0627/Leetcode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
